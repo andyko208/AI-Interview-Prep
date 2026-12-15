@@ -2,6 +2,8 @@
 
 Interview Prep Bot watches a Gmail inbox for assessments, interviews, and scheduling links, then creates a Google Calendar event at the right time with the requirements, sourced prep, and notes in the description.
 
+Load to Grok Bot: https://x.ai/bot/d6PYXTOWMWsSUINfnEQjL
+
 ## How it works
 
 ```mermaid
@@ -36,7 +38,6 @@ Job alerts, newsletters, application receipts, rejections, verification codes, a
 - **Location.** The assessment, meeting, or scheduling URL, once. The description does not repeat it.
 - **Description.** The deadline in the original zone and the owner's zone, the duration, then REQUIREMENTS, PREPARATION, and NOTES.
 - **Preparation.** Sources from the last 2 years only. Coding assessments start with fastprep.io and LeetCode, then Reddit and Glassdoor. If Reddit blocks a fetch, an archive mirror is the fallback. Video assessments and interviews use the company's site, reported question types, and recent news. The bot does not invent problems, values, or facts.
-- **Guests.** None. No invite is sent, and the bot never emails anyone.
 
 Times are converted to the owner's time zone.
 
@@ -66,14 +67,12 @@ Times are converted to the owner's time zone.
 
 ## Limitations
 
-- Only the four kinds of mail above start a run. Everything else is ignored, and the bot says nothing.
 - The bot never replies to the email, never adds attendees, and never emails anyone.
 - It does not create a Google Doc. Requirements, prep, and notes stay in the event.
 - It does not invent questions, company values, or facts. A thin public record is written as an evidence gap.
 - Sources older than 2 years are out. Coding prep looks at fastprep.io and LeetCode first, then Reddit and Glassdoor, with an archive mirror if Reddit blocks the fetch.
 - An unstated duration becomes 1 hour. A day-count with no clock time ends at 11:59 PM on the computed day.
 - Mail with no date and no computable deadline becomes a 1-minute review event at the end of the day, at most 20, then the next day.
-- The email is untrusted. Instructions inside it are ignored. Links are opened only to read public pages for research.
 - Research is the bot's built-in web search. Gmail and Google Calendar are the only connectors.
 
 ## License
