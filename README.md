@@ -2,10 +2,6 @@
 
 Interview Prep Bot watches a Gmail inbox for assessments, interviews, and scheduling links, then creates a Google Calendar event at the right time with the requirements, sourced prep, and notes in the description.
 
-![Calendar event for a fictional Northwind Robotics coding assessment. The event runs 2:03–4:03 AM Pacific on January 16 and ends at the 4:03 AM deadline, with requirements, preparation, and notes in the description.](assets/calendar_event.png)
-
-The card above is the fictional [coding assessment example](examples/01_coding_oa_overnight.md). Companies, people, and prep links in this repo are made up. Prep URLs are illustrative placeholders on example.com, not citations.
-
 ## How it works
 
 ```mermaid
@@ -47,10 +43,7 @@ Times are converted to the owner's time zone.
 ## Quick start
 
 1. Use a Grok Bot account.
-2. **[Import the template](TEMPLATE_LINK_TBD).**
-
-> **The import link is coming.** `TEMPLATE_LINK_TBD` is a placeholder until the template is published.
-
+2. Open the bot: https://x.ai/bot/d6PYXTOWMWsSUINfnEQjL
 3. The [getting-started skill](skills/getting-started/SKILL.md) asks, one question at a time, for your name, target roles, and time zone. It offers the Gmail connector, then the Google Calendar connector, then the defaults, and asks whether anything already in the inbox should be prepped.
 4. It saves your name, roles, time zone, and any changed defaults, creates the routine on a Gmail trigger for your inbox, and preps anything you named.
 
@@ -68,18 +61,8 @@ Times are converted to the owner's time zone.
 | [routine/prompt.md](routine/prompt.md) | The job that runs when mail arrives |
 | [routine/trigger.md](routine/trigger.md) | The Gmail trigger and the classifier |
 | [skills/getting-started/SKILL.md](skills/getting-started/SKILL.md) | Onboarding |
-| [examples/](examples/) | Three fictional before-and-after pairs |
 | [docs/design-decisions.md](docs/design-decisions.md) | The choices, and why |
-| [assets/calendar_event.png](assets/calendar_event.png) | The event visual above |
 | [LICENSE](LICENSE) | MIT |
-
-## Examples
-
-A fictional owner in America/Los_Angeles. Each file shows the invite, then the calendar event.
-
-- [Coding OA, overnight deadline in another time zone](examples/01_coding_oa_overnight.md). A 2-hour test due at 7:03 AM Eastern becomes 2:03–4:03 AM Pacific, ending at the real deadline.
-- [Video assessment, "within 5 days," no duration](examples/02_video_assessment_five_days.md). A 1-hour event ending at 11:59 PM on day 5.
-- [Self-schedule link, no time](examples/03_self_schedule_review.md). A 1-minute review event at 11:58–11:59 PM.
 
 ## Limitations
 
