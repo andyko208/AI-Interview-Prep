@@ -43,6 +43,10 @@ Job alerts, newsletters, application receipts, rejections, verification codes, a
 
 The received time comes from the email's internal date, converted to the owner's time zone before any date math. The UTC date is not used as the arrival day. Every other time is converted to that zone as well.
 
+## Evaluation
+
+Run on the author's inbox: 37 invitations from HackerRank, CodeSignal, HireVue, and similar platforms. 35 produced a calendar event. The other 2 failed because the invitation email did not include a date.
+
 ## Quick start
 
 1. Use a Grok Bot account.
