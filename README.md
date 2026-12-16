@@ -41,6 +41,10 @@ Job alerts, newsletters, application receipts, rejections, verification codes, a
 
 Times are converted to the owner's time zone.
 
+## Evaluation
+
+Run on the author's inbox: 37 invitations from HackerRank, CodeSignal, HireVue, and similar platforms. 35 produced a calendar event. The other 2 failed because the invitation email did not include a date.
+
 ## Quick start
 
 1. Use a Grok Bot account.
