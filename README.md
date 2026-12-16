@@ -45,7 +45,12 @@ The received time comes from the email's internal date, converted to the owner's
 
 ## Evaluation
 
-Run on the author's inbox: 37 invitations from HackerRank, CodeSignal, HireVue, and similar platforms. 35 produced a calendar event. The other 2 failed because the invitation email did not include a date.
+I ran the bot on a real inbox of assessment invitations and checked each calendar event for correctness: the date, time, and length follow the deadline rules; the title format; a real assessment URL in the location; and the Deadline line first in the description.
+
+| Category | Successes | Failures |
+|---|---|---|
+| Technical (HackerRank, CodeSignal, CoderPad, etc.) | 8 | 14 |
+| Behavioral (HireVue recorded video, Chakra AI interview, etc.) | 7 | 6 |
 
 ## Quick start
 
@@ -83,4 +88,4 @@ Run on the author's inbox: 37 invitations from HackerRank, CodeSignal, HireVue, 
 
 ## License
 
-[MIT](LICENSE). Copyright 2026 Kyung Myung Ko.
+[MIT](LICENSE). Copyright 2026.
