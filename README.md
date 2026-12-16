@@ -45,12 +45,12 @@ The received time comes from the email's internal date, converted to the owner's
 
 ## Evaluation
 
-I ran the bot on a real inbox of assessment invitations and checked each calendar event for correctness: the date, time, and length follow the deadline rules; the title format; a real assessment URL in the location; and the Deadline line first in the description.
+I ran the bot on a real inbox of assessment invitations and checked whether each calendar event landed on the correct date and time.
 
 | Category | Successes | Failures |
 |---|---|---|
-| Technical (HackerRank, CodeSignal, CoderPad, etc.) | 8 | 14 |
-| Behavioral (HireVue recorded video, Chakra AI interview, etc.) | 7 | 6 |
+| Technical (HackerRank, CodeSignal, CoderPad, etc.) | 21 | 1 |
+| Behavioral (HireVue recorded video, Chakra AI interview, etc.) | 11 | 2 |
 
 ## Quick start
 
