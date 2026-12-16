@@ -1,4 +1,4 @@
-# Interview Prep Bot
+# AI Interview Prep
 
 Interview Prep Bot watches a Gmail inbox for assessments, interviews, and scheduling links, then creates a Google Calendar event at the right time with the requirements, sourced prep, and notes in the description.
 
